@@ -1145,6 +1145,7 @@ To get the most out of this roadmap:
 - [Krebs on Security](https://krebsonsecurity.com/)
 - [The Hacker News](https://thehackernews.com/)
 - [BleepingComputer](https://www.bleepingcomputer.com/)
+- [CSN CyberSecurity News](https://www.youtube.com/@CyberSecurityNewsNetwork/live)
 
 ---
 
